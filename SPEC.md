@@ -2,11 +2,9 @@
 
 **Status:** Unfinished draft, version 0.9 (project stopped) · **Author:** Teppo Salonen · December 2026
 
-> **This project is stopped, and this draft was never finished.** I did not complete my review of it, so it may contain errors, and some sections may contradict others.
+> **This project is stopped, and this draft was never finished.** It may contain errors, and some sections may contradict others.
 >
-> I stopped because passports issued by hostile states cannot be trusted. A passport proves only what the state that signed it says, so a government can enroll its citizens' passports itself, or issue passports for people who do not exist. That compromises the shadow elections. Worse, it lets such a government steal from the global UBI pool, at the expense of every other user. The [README](README.md) explains this in full.
->
-> If you can find a way around this problem, I encourage you to build on this design.
+> If you can find a way around the problems explained in the [README](README.md), I encourage you to build on this design.
 
 ## Abstract
 
@@ -15,8 +13,6 @@ Pnyx is a system for global and national polling in which every participant is a
 Every verified human may claim one (1) newly minted **Pnyx token** per day. This is the only way tokens are ever created: there is no pre-mine, no founder's allocation, and no other issuance. The token has one use defined by the protocol: it is the only currency accepted in an auction where anyone can bid to put a question to the verified population. Every token spent in the auction is burned. Because new tokens come only from the UBI, and spent tokens never return, anyone who wants to ask a question must in effect buy tokens that began as someone's basic income. This is what gives the UBI a real-world value: as long as people want to pay to ask questions on Pnyx, the tokens everyone receives are worth what askers are willing to pay for them.
 
 Voting is free, one person one vote, and secret. Votes cannot be proven to anyone, and can be changed until the poll closes, so they cannot be bought or coerced in any way the buyer can verify. Money can buy a question onto the ballot. It can never buy an answer.
-
-The gravest limit is that a passport proves only what the state that signed it says. A government can enroll its citizens' passports itself, before or after handing them over, or invent citizens, and then take their UBI and cast their votes. Nothing in Pnyx prevents this, and real citizens enrolled by their own government do not show in the public data. Wherever a government does this, Pnyx results from its country say nothing about what its people think, and a shadow election there cannot work. Such a government cannot vote in other countries' polls, but it adds weight to every worldwide figure of a global poll, unless a core excludes it: an excluded state's people receive no UBI, and their votes are published separately and left out of worldwide figures (§3.1). Everything this document says about real humans, results, and the UBI holds only where governments do not do this (§4.3).
 
 In the long run the burn balances the mint, and the poll market sets a floor under the value of the UBI: one day's UBI is worth roughly the world's daily spending on Pnyx polls divided by the number of people claiming it. Any other demand for the token, for example its use as everyday money, raises that value further. This paper specifies a basic income that sustains itself from genuine, recurring demand for something only humans can supply: their opinion.
 
